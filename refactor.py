@@ -1,6 +1,8 @@
 import os
 import re
 
+import utils.transport
+import utils.session
 def process_file(filepath):
     with open(filepath, 'r') as f:
         content = f.read()
